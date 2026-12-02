@@ -1,9 +1,9 @@
 {
-  "version": "0.1.75",
-  "sha8": "dd8cdc23",
+  "version": "0.1.76",
+  "sha8": "806773b6",
   "sha256": {
-    "x86_64-linux": "621c78a5b55dfcaa7ed66fe1b7f2fc6990157467561fc16cfcf475433913e094",
-    "aarch64-darwin": "95b73bab90d2e8d5a9d93da3403fbe72f84030c12427515186814bc30ec40bc2",
-    "x86_64-darwin": "991f565d3e295eacbe8f694cce293c65f92a1acf9abc514c6689477b08117129"
+    "x86_64-linux": "f13ccc0e22d92983f5fbf558360cd213cd8629694f00565aa09e281d03f058a0",
+    "aarch64-darwin": "4e8528e2131d95dd2097c45aa267bebd9d249f76f3bdf4c0e7f73308bb6bf2b6",
+    "x86_64-darwin": "f64cfbf4a7d730023272ed2b40c1592e0736f49d3979362fd4189efa4042cca9"
   }
 }
